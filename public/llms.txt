@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+סטודיו A הוא מרחב ייחודי לנשים בלבד המשלב אימוני כוח עם שיטת פילאטיס. בואי לחוות אימון שמחזק את הגוף ומעצים את הנפש בסביבה תומכת.
+
+### שיעורים
+https://example.com/classes
+גלי את מגוון השיעורים שלנו: אימוני כוח, פילאטיס מכשירים, שיעורים קבוצתיים ואישיים. כל שיעור מותאם לרמתך ומעוצב במיוחד עבור נשים.
+
+### שיטת אימון
+https://example.com/method
+למדי על השיטה המיוחדת של סטודיו A: שילוב חכם של בניית כוח עם עקרונות פילאטיס לחיזוק, גמישות ומודעות גופנית מלאה. גישה שמתאימה לכל אישה.
+
+### מחירון
+https://example.com/pricing
+בחרי את המנוי המושלם עבורך מבין מגוון אפשרויות גמישות. מחירים הוגנים, ללא עלויות נסתרות. התחילי את המסע שלך בסטודיו A עוד היום!
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
